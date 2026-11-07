@@ -1,1 +1,66 @@
 import numpy as np
+import random
+import sys
+
+def main_menu(width=None, height=None, array=None):
+    print("Выберите действие:")
+    options = ["1. Ввод размера массива", "2. Создание массива", 
+               "3. Просмотр созданного массива", "4. Выполнение функций",
+               "5.Выход"]
+    for i in options:
+        print(i) 
+    try:
+        choice = int(input())
+    except ValueError:
+        print("Ошибка: введите число!")
+        return main_menu(width, height, array)
+    if choice == 1:
+        print("Введите ширину массива")
+        width = int(input())
+        print("Введите высоту массива")
+        height = int(input())
+        main_menu(width, height, array) 
+    elif choice == 2:
+        if width is None or height is None:
+            print("Сначала задайте размеры массива (пункт 1)!")
+            return main_menu(width, height, array)
+        print("Выберите действие: ")
+        variants = ["1. Вручную", "2. Автоматически", "3. Назад"]
+        for i in variants:
+            print(i)
+        variant = int(input())
+        if variant == 1:
+            array = []
+            for k in range(height):
+                row = []
+                for j in range(width):
+                    print(f"Введите элемент под индексом [{k}][{j}]")
+                    row.append(input())
+                array.append(row)
+            main_menu(width, height, array)
+        elif variant == 2:
+            array = [[random.randint(1, 100) for _ in range(width)] for _ in range(height)]
+            main_menu(width, height, array)
+        elif variant == 3:
+            main_menu(width, height, array)
+    elif choice == 3:
+        if array is None:
+            print("Массив еще не создан!")
+        else:
+            for row in array:
+                print(row)
+        main_menu(width, height, array)
+    elif choice == 4:
+        print("Выберите функцию для выполнения:")
+        functions = ["А: Напечатать индексы отрицательных элементов массива",
+                     "Б: Вывести на экран элементы массива, кратные 5, и их индексы",
+                     "В: Вычислить сумму элементов каждого столбца и строки",
+                     "Г: Найти сумму всех чётных элементов двумерного массива целых чисел",
+                     "Д: Поэлементно вычесть последнюю строку из всех строк, кроме последней"]
+        for i in functions:
+            print(i)
+        # Здесь тоже нужно передавать аргументы, если будете вызывать main_menu() снова
+        main_menu(width, height, array)
+    elif choice == 5:
+        sys.exit()
+main_menu()
