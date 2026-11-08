@@ -6,6 +6,8 @@ import sys
 
 
 
+
+
 def main_menu(width=None, height=None, array=None):
     print("Выберите действие:")
     options = ["1. Ввод размера массива", "2. Создание массива", 
@@ -79,3 +81,4 @@ def main_menu(width=None, height=None, array=None):
     elif choice == 5:
         sys.exit()
 main_menu()
+
