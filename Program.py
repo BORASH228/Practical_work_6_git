@@ -59,8 +59,19 @@ def main_menu(width=None, height=None, array=None):
                      "Д: Поэлементно вычесть последнюю строку из всех строк, кроме последней"]
         for i in functions:
             print(i)
-        # Здесь тоже нужно передавать аргументы, если будете вызывать main_menu() снова
-        main_menu(width, height, array)
+        function_choice = input()
+        if function_choice.strip().lower() == "а":
+            function_3(array)
+        elif function_choice.strip().lower() == "б":
+            function_5(array)
+        elif function_choice.strip().lower() == "в":
+            function_6(array)
+        elif function_choice.strip().lower() == "г":
+            function_22(array)
+        elif function_choice.strip().lower() == "д":
+            function_15(array)
+        else:
+            main_menu(width, height, array)
     elif choice == 5:
         sys.exit()
 main_menu()
