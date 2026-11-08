@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import numpy as np
 import random
 import sys
@@ -16,6 +17,13 @@ def function_5(array):
                 print(f"Элемент {value} имеет индекс: [{row_index}][{col_index}]")
 
 
+def function_6(array):
+    print("Сумма элементов каждой строки:")
+    for row in array:
+        print(sum(row))
+    print("Сумма элеметов каждого столбца:")
+    for col_index, col in enumerate(zip(*array)):
+        print(f"Столбец {col_index}: {sum(col)}")
 
 
 def main_menu(width=None, height=None, array=None):
@@ -91,7 +99,4 @@ def main_menu(width=None, height=None, array=None):
     elif choice == 5:
         sys.exit()
 main_menu()
-
-
-
 
