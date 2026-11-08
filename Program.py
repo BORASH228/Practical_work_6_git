@@ -34,6 +34,14 @@ def function_22(array):
     print(f"Сумма чётных элементов массива равна: {sum_of_elements}")
 
 
+def function_15(array):
+    last_row = array[-1].copy() 
+    for i in range(len(array) - 1):
+        for j in range(len(array[i])):
+            array[i][j] -= last_row[j]
+    print(array)
+    return array
+
 
 def main_menu(width=None, height=None, array=None):
     print("Выберите действие:")
