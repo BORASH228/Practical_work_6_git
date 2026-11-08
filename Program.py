@@ -1,4 +1,3 @@
-import numpy as np
 import random
 import sys
 
@@ -20,7 +19,7 @@ def function_6(array):
     print("Сумма элементов каждой строки:")
     for row in array:
         print(sum(row))
-    print("Сумма элеметов каждого столбца:")
+    print("Сумма элементов каждого столбца:")
     for col_index, col in enumerate(zip(*array)):
         print(f"Столбец {col_index}: {sum(col)}")
 
@@ -39,7 +38,8 @@ def function_15(array):
     for i in range(len(array) - 1):
         for j in range(len(array[i])):
             array[i][j] -= last_row[j]
-    print(array)
+    for row in array:
+        print(row)
     return array
 
 
@@ -76,11 +76,11 @@ def main_menu(width=None, height=None, array=None):
                 row = []
                 for j in range(width):
                     print(f"Введите элемент под индексом [{k}][{j}]")
-                    row.append(input())
+                    row.append(int(input()))
                 array.append(row)
             main_menu(width, height, array)
         elif variant == 2:
-            array = [[random.randint(1, 100) for _ in range(width)] for _ in range(height)]
+            array = [[random.randint(-100, 100) for _ in range(width)] for _ in range(height)]
             main_menu(width, height, array)
         elif variant == 3:
             main_menu(width, height, array)
