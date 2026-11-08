@@ -9,6 +9,11 @@ def function_3(array):
                 print(f"Элемент {value} имеет индекс: [{row_index}][{col_index}]")
 
 
+def function_5(array):
+    for row_index, row in enumerate(array):
+        for col_index, value in enumerate(row):
+            if value % 5 ==0:
+                print(f"Элемент {value} имеет индекс: [{row_index}][{col_index}]")
 
 
 
@@ -86,5 +91,7 @@ def main_menu(width=None, height=None, array=None):
     elif choice == 5:
         sys.exit()
 main_menu()
+
+
 
 
