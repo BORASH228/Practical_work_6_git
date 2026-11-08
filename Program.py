@@ -2,6 +2,10 @@ import numpy as np
 import random
 import sys
 
+
+
+
+
 def main_menu(width=None, height=None, array=None):
     print("Выберите действие:")
     options = ["1. Ввод размера массива", "2. Создание массива", 
