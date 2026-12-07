@@ -30,7 +30,7 @@ def function_6(array):
     print("Сумма элементов каждой строки:")
     for row in array:
         print(sum(row))
-        
+
     print("Сумма элементов каждого столбца:")
     for col_index, col in enumerate(zip(*array)):
         print(f"Столбец {col_index}: {sum(col)}")
@@ -87,12 +87,12 @@ def main_menu(width=None, height=None, array=None):
         if width is None or height is None:
             print("Сначала задайте размеры массива (пункт 1)!")
             return main_menu(width, height, array)
-            
+
         print("Выберите действие: ")
         variants = ["1. Вручную", "2. Автоматически", "3. Назад"]
         for variant in variants:
             print(variant)
-            
+
         variant = int(input())
         if variant == 1:
             array = []
@@ -103,14 +103,14 @@ def main_menu(width=None, height=None, array=None):
                     row.append(int(input()))
                 array.append(row)
             main_menu(width, height, array)
-            
+
         elif variant == 2:
             array = [
                 [random.randint(-100, 100) for _ in range(width)]
                 for _ in range(height)
             ]
             main_menu(width, height, array)
-            
+
         elif variant == 3:
             main_menu(width, height, array)
 
@@ -135,7 +135,7 @@ def main_menu(width=None, height=None, array=None):
         ]
         for func_desc in functions:
             print(func_desc)
-            
+
         function_choice = input().strip().lower()
         if function_choice == "а":
             function_3(array)
