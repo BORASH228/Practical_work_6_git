@@ -106,7 +106,7 @@ def main_menu(width=None, height=None, array=None):
 
         elif variant == 2:
             array = [
-                [random.randint(-100, 100) for _ in range(width)]
+                [random.randint(-1000, 1000) for _ in range(width)]
                 for _ in range(height)
             ]
             main_menu(width, height, array)
@@ -126,7 +126,8 @@ def main_menu(width=None, height=None, array=None):
         print("Выберите функцию для выполнения:")
         functions = [
             "А: Напечатать индексы отрицательных элементиков массива",
-            "Б: Вывести на экрачик элементики массива, кратные 5, и их индексы",
+            "Б: Вывести на экрачик элементики массива, "
+            "кратные 5, и их индексы",
             "В: Вычислить сумму элементиков каждого столбца и строки",
             "Г: Найти сумму всех чётных элементиков двумерного массива "
             "целых чисел",
