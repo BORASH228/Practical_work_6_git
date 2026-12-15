@@ -152,6 +152,7 @@ def main_menu(width=None, height=None, array=None):
             main_menu(width, height, array)
 
     elif choice == 5:
+        print("ДУРАК!!! Я НЕ ДЕРЕ ЦУН ЦУН ДЕРЕ!! ХММ//")
         sys.exit()
 
 
