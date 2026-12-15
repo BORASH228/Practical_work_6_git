@@ -1,14 +1,14 @@
-"""Программа для работы с двумерными массивами."""
+"""Программа для работы с двумерными массивами. НЯЯЯ"""
 import random
 import sys
 
-print("Вот здесь будет конфликт")
+print("Вот здесь будет конфликт:3")
 
-print("Нет, здесь не будет конфликта!")
+print("Нет, здесь не будет конфликта!;))) ХЕХЕ повелся, дурак))")
 
 
 def function_3(array):
-    """Находит и выводит индексы отрицательных элементов массива."""
+    """Находит и выводит индексы отрицательных элементов массивя."""
     for row_index, row in enumerate(array):
         for col_index, value in enumerate(row):
             if value < 0:
@@ -17,7 +17,7 @@ def function_3(array):
 
 
 def function_5(array):
-    """Выводит элементы, кратные 5, и их индексы."""
+    """Выводит элементы, кратные 5, и их индексы.НЯЯ"""
     for row_index, row in enumerate(array):
         for col_index, value in enumerate(row):
             if value % 5 == 0:
@@ -26,7 +26,7 @@ def function_5(array):
 
 
 def function_6(array):
-    """Вычисляет сумму элементов каждой строки и каждого столбца."""
+    """Вычисляет сумму элементов каждой строки и каждого столбца.))))"""
     print("Сумма элементов каждой строки:")
     for row in array:
         print(sum(row))
@@ -37,17 +37,17 @@ def function_6(array):
 
 
 def function_22(array):
-    """Находит сумму всех чётных элементов двумерного массива."""
+    """Находит сумму всех чётных элементиков двумерного массива."""
     sum_of_elements = 0
     for row in array:
         for value in row:
             if value % 2 == 0:
                 sum_of_elements += value
-    print(f"Сумма чётных элементов массива равна: {sum_of_elements}")
+    print(f"Сумма чётных элементиков массива равна: {sum_of_elements}")
 
 
 def function_15(array):
-    """Поэлементно вычитает последнюю строку из всех остальных."""
+    """Поэлементно вычитает последнюю строчечку из всех остальных."""
     last_row = array[-1].copy()
     for i in range(len(array) - 1):
         for j in range(len(array[i])):
@@ -58,14 +58,14 @@ def function_15(array):
 
 
 def main_menu(width=None, height=None, array=None):
-    """Главное меню программы."""
+    """Глявное меню программы."""
     print("Выберите действие:")
     options = [
-        "1. Ввод размера массива",
-        "2. Создание массива",
-        "3. Просмотр созданного массива",
-        "4. Выполнение функций",
-        "5. Выход",
+        "1. Ввод размера массива;3",
+        "2. Создание массива>+<",
+        "3. Просмотр созданного массива\\> <\\",
+        "4. Выполнение функций^=^",
+        "5. Выход:((",
     ]
     for option in options:
         print(option)
@@ -73,19 +73,27 @@ def main_menu(width=None, height=None, array=None):
     try:
         choice = int(input())
     except ValueError:
-        print("Ошибка: введите число!")
+        print("Ошибочка): введите число!")
         return main_menu(width, height, array)
 
     if choice == 1:
-        print("Введите ширину массива")
-        width = int(input())
-        print("Введите высоту массива")
-        height = int(input())
+        while True:
+            print("Введите ширину массива")
+            width = int(input())
+            if width <= 0:
+                print("Ширина должна быть положительной. НЯ")
+            else: break
+        while True:
+            print("Введите высоту массива")
+            height = int(input())
+            if height <= 0:
+                print("Высота должна быть положительной^-^")
+            else: break
         main_menu(width, height, array)
 
     elif choice == 2:
         if width is None or height is None:
-            print("Сначала задайте размеры массива (пункт 1)!")
+            print("Сначала задайте размерчик массива (пункт 1)!")
             return main_menu(width, height, array)
 
         print("Выберите действие: ")
@@ -106,7 +114,7 @@ def main_menu(width=None, height=None, array=None):
 
         elif variant == 2:
             array = [
-                [random.randint(-100, 100) for _ in range(width)]
+                [random.randint(-1000, 1000) for _ in range(width)]
                 for _ in range(height)
             ]
             main_menu(width, height, array)
@@ -125,12 +133,13 @@ def main_menu(width=None, height=None, array=None):
     elif choice == 4:
         print("Выберите функцию для выполнения:")
         functions = [
-            "А: Напечатать индексы отрицательных элементов массива",
-            "Б: Вывести на экран элементы массива, кратные 5, и их индексы",
-            "В: Вычислить сумму элементов каждого столбца и строки",
-            "Г: Найти сумму всех чётных элементов двумерного массива "
+            "А: Напечатать индексы отрицательных элементиков массива",
+            "Б: Вывести на экрачик элементики массива, "
+            "кратные 5, и их индексы",
+            "В: Вычислить сумму элементиков каждого столбца и строки",
+            "Г: Найти сумму всех чётных элементиков двумерного массива "
             "целых чисел",
-            "Д: Поэлементно вычесть последнюю строку из всех строк, "
+            "Д: Поэлементно вычесть последнюю строчечку из всех строк, "
             "кроме последней",
         ]
         for func_desc in functions:
@@ -151,6 +160,7 @@ def main_menu(width=None, height=None, array=None):
             main_menu(width, height, array)
 
     elif choice == 5:
+        print("ДУРАК!!! Я НЕ ДЕРЕ ЦУН ЦУН ДЕРЕ!! ХММ//")
         sys.exit()
 
 
