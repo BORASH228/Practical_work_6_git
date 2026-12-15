@@ -77,10 +77,18 @@ def main_menu(width=None, height=None, array=None):
         return main_menu(width, height, array)
 
     if choice == 1:
-        print("Введите ширину массива")
-        width = int(input())
-        print("Введите высоту массива")
-        height = int(input())
+        while True:
+            print("Введите ширину массива")
+            width = int(input())
+            if width <= 0:
+                print("Ширина должна быть положительной. НЯ")
+            else: break
+        while True:
+            print("Введите высоту массива")
+            height = int(input())
+            if height <= 0:
+                print("Высота должна быть положительной^-^")
+            else: break
         main_menu(width, height, array)
 
     elif choice == 2:
